@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Intent routing for a bank chatbot: small models and LLMs side by side"
+authors:
+  - family-names: Hussain
+    given-names: Ashhar
+    orcid: "https://orcid.org/0009-0009-1568-9852"
+    affiliation: "University of Kotli, Azad Jammu and Kashmir"
+date-released: 2026-12-04
+url: "https://github.com/Ashhar-Hussain/intent-routing-llm"
+repository-code: "https://github.com/Ashhar-Hussain/intent-routing-llm"
+license: MIT
+type: software

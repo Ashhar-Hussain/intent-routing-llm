@@ -64,6 +64,12 @@ GPU part: open the notebook with the Colab badge above, choose a GPU runtime and
 - `scripts/plot_cascade.py`: the figure above
 - `tests/`: unit tests (run in CI with ruff)
 
+## Related studies
+
+- [urdu-quant-fidelity](https://github.com/Ashhar-Hussain/urdu-quant-fidelity): whether 8-bit and 4-bit LLMs stay faithful in Urdu
+- [ami-edge-shift](https://github.com/Ashhar-Hussain/ami-edge-shift): whether INT8 compression hurts insect classifiers most in new regions
+- [docs-qa-rag-api](https://github.com/Ashhar-Hussain/docs-qa-rag-api): question answering over your own documents, with cited sources
+
 ## License
 
 MIT
